@@ -2,9 +2,7 @@
 This is the source code that I used to calculate the matrices and vectors for this assignment.
 ## Running the code
 You can run the code online at [Here](https://www.online-python.com/)  
-Or, you can run locally:
-
-I only used numpy but you can install that using pip.
+Or, you can run locally using python and numpy:
 ```bash
 pip install -r requirements.txt
 ```
